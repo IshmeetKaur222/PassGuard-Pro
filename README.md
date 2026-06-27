@@ -54,7 +54,7 @@ PassGuard-Pro/
 1. Download or clone this repository.
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/PassGuard-Pro.git
+git clone https://github.com/IshmeetKaur222/PassGuard-Pro.git
 ```
 
 2. Open the project folder.
