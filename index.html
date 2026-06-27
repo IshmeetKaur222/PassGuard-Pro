@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>PassGuard Pro</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="dashboard">
+
+    <div class="header">
+
+        <h1><i class="fas fa-shield-alt"></i> PassGuard</h1>
+
+        <p>Password Strength Analyzer</p>
+
+    </div>
+
+    <div class="main-grid">
+
+        <!-- LEFT PANEL -->
+
+        <div class="left-panel">
+
+            <div class="card">
+
+                <h2>Enter Password</h2>
+
+                <div class="password-box">
+
+                    <i class="fas fa-lock"></i>
+
+                    <input
+                    type="password"
+                    id="password"
+                    placeholder="Enter a secure password">
+
+                    <i
+                    class="fas fa-eye"
+                    id="togglePassword"></i>
+
+                </div>
+
+                <div class="action-buttons">
+
+                    <button id="generateBtn">
+                        <i class="fas fa-bolt"></i>
+                        Generate
+                    </button>
+
+                    <button id="copyBtn">
+                        <i class="fas fa-copy"></i>
+                        Copy
+                    </button>
+
+                </div>
+
+            </div>
+
+            <div class="card">
+
+                <div class="strength-header">
+
+                    <h2 id="strengthMessage">
+                        Not Checked
+                    </h2>
+
+                </div>
+
+                <div class="progress-container">
+
+                    <div id="bar"></div>
+
+                </div>
+
+                <div class="stats">
+
+                    <div>
+
+                        <p>Strength</p>
+
+                        <h3 id="percentage">
+                            0%
+                        </h3>
+
+                    </div>
+
+                    <div>
+
+                        <p>Crack Time</p>
+
+                        <h3 id="crackTime">
+                            -
+                        </h3>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="card">
+
+                <h2>Password Requirements</h2>
+
+                <ul id="requirements">
+
+                    <li id="length">
+                        ❌ 8+ Characters
+                    </li>
+
+                    <li id="upper">
+                        ❌ Uppercase
+                    </li>
+
+                    <li id="lower">
+                        ❌ Lowercase
+                    </li>
+
+                    <li id="number">
+                        ❌ Number
+                    </li>
+
+                    <li id="special">
+                        ❌ Special Character
+                    </li>
+
+                </ul>
+
+                <div id="suggestions"></div>
+
+            </div>
+
+        </div>
+
+        <!-- RIGHT PANEL -->
+
+        <div class="right-panel">
+
+            <div class="card">
+
+                <h2>Password Tips</h2>
+
+                <ul class="tips">
+
+                    <li>✔ Use 8+ characters</li>
+
+                    <li>✔ Mix Upper & Lower Case</li>
+
+                    <li>✔ Include Numbers & Symbols</li>
+
+                </ul>
+
+            </div>
+
+            <div class="card">
+
+                <h2>Password Meter</h2>
+
+                <div class="meter-box">
+
+                    <div class="meter-circle">
+
+                        <span id="meterScore">
+
+                            0%
+
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="card">
+
+                <div class="history-title">
+
+                    <h2>Recent Passwords</h2>
+
+                    <button id="clearHistory">
+
+                        <i class="fas fa-trash"></i>
+
+                    </button>
+
+                </div>
+
+                <div id="history">
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="footer">
+
+        <span>
+
+            🔒 PassGuard Pro • Secure Your Password
+
+        </span>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
